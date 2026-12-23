@@ -33,22 +33,39 @@ By working through this guide, you will learn to:
   Module   Topics                                                Status
   -------- ----------------------------------------------------- ----------------------
   1        WAN fundamentals, LAN vs WAN, WAN transports          Covered
+  
   2        Traditional WAN and MPLS architecture                 Covered
+  
   3        Why enterprises adopt SD-WAN                          Covered
+  
   4        SD-WAN fundamentals and benefits                      Covered
+  
   5        Underlay vs overlay and secure tunnels                Covered
+  
   6        BFD and path-health concepts                          Covered
+  
   7        Cisco SD-WAN architecture and four planes             Covered
+  
   8        Component roles and device onboarding                 Covered conceptually
+  
   9        Control connections vs data-plane connections         Covered
+  
   10       Control-connection troubleshooting                    Covered conceptually
+  
   11       OMP and TLOC                                          Next
+  
   12       Route advertisement and route selection               Planned
+  
   13       Templates and policies                                Planned
+  
   14       Application-aware routing, SLA and QoS                Planned
+  
   15       Segmentation, high availability and security          Planned
+  
   16       Operations, monitoring and advanced troubleshooting   Planned
+  
   17       Traditional WAN to SD-WAN migration                   Planned
+  
   18       Network automation and AI-assisted operations         Planned
 
 ------------------------------------------------------------------------
