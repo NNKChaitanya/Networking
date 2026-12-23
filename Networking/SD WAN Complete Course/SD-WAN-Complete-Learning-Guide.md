@@ -861,5 +861,3 @@ automation and AI-assisted network operations.
 
 ------------------------------------------------------------------------
 
-*This is a living document. Add validated diagrams, lab results, command
-outputs and lessons learned as each module is completed.*
